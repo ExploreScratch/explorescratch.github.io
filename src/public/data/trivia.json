@@ -1,0 +1,22 @@
+[
+    {
+        "question": "When was Scratch 1.0 released initally?",
+        "answer": 0,
+        "options": [
+            "2007",
+            "2006",
+            "2020",
+            "2002"
+        ]
+    },
+    {
+        "question": "Who is the second most followed Scratcher?",
+        "answer": 2,
+        "options": [
+            "Will_Wam",
+            "griffpatch_tutor",
+            "ScratchCat",
+            "griffpatch"
+        ]
+    }
+]
