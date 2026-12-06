@@ -28,8 +28,14 @@
           {
             "type": 2,
             "style": 5,
-            "label": "Link",
+            "label": "Home",
             "url": "https://explorescratch.github.io/"
+          },
+          {
+            "type": 2,
+            "style": 5,
+            "label": "Explore",
+            "url": "https://explorescratch.github.io/explore.html"
           }
         ]
       }
