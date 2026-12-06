@@ -21,3 +21,6 @@ The site homepage will be located at `src/public/index.html`.
 Should you wish to change the production routes, they are located at `src/config.json` as well as `src/public/scripts/constants.js`.
 
 The server repository is updated on a cron job and is responsible for compiling the front page projects as well as the explore page results. If you wish to change how it works you may point the site production routes toward your local copy of the server.
+
+## Contributing
+Contributions such as article pull requests or changes to the code are allowed, though being merged is not a given. I'll review all requested changes and bug reports.
